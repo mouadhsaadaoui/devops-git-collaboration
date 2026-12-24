@@ -1,1 +1,1 @@
-ceci est un contect
+ceci est un contact
